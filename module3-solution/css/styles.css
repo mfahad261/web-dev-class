@@ -1,0 +1,16 @@
+/* Give the main section a distinct background and height */
+#main-section {
+  background-color: #f8f8f8;
+  height: 1000px; /* makes it tall */
+  padding: 20px;
+}
+
+/* Optional: make navbar look nice */
+.navbar {
+  margin-bottom: 0;
+}
+
+/* Style mobile dropdown background */
+.navbar-nav {
+  background-color: #ddd;
+}
